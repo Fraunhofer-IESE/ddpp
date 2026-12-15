@@ -1,0 +1,15 @@
+theme: jekyll-theme-cayman
+
+title: ddpp
+description: ddpp - Decentralized Data Protection Protocol
+use_breadcrumbs: true
+
+plugins:
+  - jemoji
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+navigation:
+  - name: "Home"
+    link: ""
+    icon: "/ddpp/assets/images/house-solid.svg"
