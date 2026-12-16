@@ -17,6 +17,10 @@ $section-headings-color: #0392B0;
   background-repeat: no-repeat;
 }
 
+a {
+	color: #0392B0;
+}
+
 #content {
 	max-width: 96rem;
 }
@@ -46,6 +50,7 @@ $section-headings-color: #0392B0;
 
 .main-content h3 {
 	margin-bottom: 0rem !important;
+	font-weight: bold !important; 
 }
 
 .main-content h4 {

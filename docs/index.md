@@ -1,6 +1,6 @@
 ---
 title: "ddpp | Decentralized Data Privacy Protocol"
-description: "Fraunhofer IESE und die Universität des Saarlandes entwickeln ein dezentrales Protokoll für Datenschutzeinstellungen."
+description: "ddpp | Decentralized Data Privacy Protocol"
 lang: de
 ---
 
